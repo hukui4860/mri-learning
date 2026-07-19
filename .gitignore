@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+!.cursor/
+
+# Local secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local study materials (copyrighted — keep on disk, not in git)
+materials/
+教材/
+讲义/
+真题/
+downloads/
+*.pdf
+!refs/**/*.md
+
+# DICOM / large imaging data
+*.dcm
+*.nii
+*.nii.gz
+data/
+dicom/
+
+# Temp / tool output
+tmp/
+.temp/
+*.log
+parallel-*.json
+*-search.json
+
+# Node / Python accidental clutter
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# GitHub device-flow temp
+.gh-*
