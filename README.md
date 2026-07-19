@@ -3,6 +3,8 @@
 面向 **磁共振成像（MRI）全流程系统学习** 的 Cursor 工作区：基础知识 → 核心原理 → 硬件与序列 → 安全 → 临床应用 → 高级技术。  
 方法骨架借鉴 [CFP-Study](https://github.com/chenran818/CFP-Study)（苏格拉底导师 + 会话归档 + 单一进度表），并启用 Rules / Skills。
 
+**默认学习深度 = PEDDI 讲义级**（机制拆路、公式拆项、机旁反例、易混清单、口头可验收）。量规见 `refs/deep-dive-rubric.md`，产出在 `notes/深度包/`。适合已有 CT/MRI 操作经验、需要深度学习的学习者；通关式短讲仅在明确要求「只要摘要」时使用。
+
 > 说明：你提供的 `https://github.com/hukui4860/-` 当前为 404；本库按 CFP 方法 + 本机「注册核安全工程师考试」项目的 Cursor 工程化实践搭建。若另有正确仓库地址，可再对齐其目录习惯。
 
 ## 快速开始（每日怎么用）
@@ -24,6 +26,8 @@
 | `progress/mri-study-tracker.md` | **唯一进度真相源**（阶段 A/B/C、模块掌握度） |
 | `sessions/` | 按日过程归档；模板见 `SESSION-TEMPLATE.md` |
 | `notes/` | 公式卡 / 对比表 / 复习笔记（可反复默写，非进度真相源） |
+| `notes/深度包/` | **PEDDI 级深度讲义**（每节点一包；总索引 `00-深度包总索引.md`） |
+| `refs/deep-dive-rubric.md` | 讲义档验收量规（D1–D10） |
 | `refs/syllabus-map.md` | 全流程大纲地图（模块与优先级） |
 | `refs/symbol-glossary.md` | MRI 符号与可读写法约定 |
 | `refs/resource-index.md` | 公开学习资源索引（不含版权教材全文） |
@@ -60,7 +64,8 @@
 
 | 你想做的事 | 对 Agent 说 |
 |------------|-------------|
-| 开新课 | 「对照 syllabus-map，今天从 P0 下一未学模块开始，苏格拉底讲」 |
+| 开新课（深潜） | 「按 deep-dive-rubric，今天把 M? 写成讲义档深度包」 |
+| 开新课（摘要） | 「只要通关档摘要」——例外，不标深度 ✅ |
 | 收工双写 | 「执行 mri-session-close」 |
 | 刷弱项 | 「执行 mri-weak-spot-drill」 |
 | 病例读片 | 「执行 mri-case-read，神经系统」 |

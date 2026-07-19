@@ -5,16 +5,16 @@
 
 ## 核心约定
 
-1. **苏格拉底**教法；讲解约 **200 字**；必做理解检查。
+1. **默认 PEDDI 级深潜**：按 `refs/deep-dive-rubric.md` 写 `notes/深度包/`；探底问反例。约 200 字仅用于用户指定的通关档。
 2. **安全与关键数字不瞎猜**：SAR、植入物、对比剂禁忌、场强相关限值 → 技能 `mri-concept-verify`。
-3. **进度唯一真相源**：`progress/mri-study-tracker.md`。
-4. **会话双写**：`sessions/YYYY-MM-DD/session-notes.md` + 更新 tracker → 技能 `mri-session-close`。
-5. **公式可读优先**：`ω0 = γB0`、`T1/T2`、`TR/TE/FA`（见导师规则与 `refs/symbol-glossary.md`）。
+3. **进度唯一真相源**：`progress/mri-study-tracker.md`（掌握 + 深度）。
+4. **会话收工**：session + tracker + 深度索引 → 技能 `mri-session-close`。
+5. **公式可读优先、拆项书写**：`ω0 = γB0`、`T1/T2`、`TR/TE/FA`。
 
 ## 优先级
 
-- **P0** 核心物理与常用序列/安全 · **P1** 临床协议与伪影质控 · **P2** 高级/研究向（低优先级）
-- 地图：`refs/syllabus-map.md`｜安全：`refs/safety-index.md`｜监测：`refs/field-watch.md`｜资源：`refs/resource-index.md`
+- **P0** 核心物理与常用序列/安全 · **P1** 临床协议与伪影质控 · **P2** 高级（排后仍须深度包）
+- 地图：`refs/syllabus-map.md`｜深度：`refs/deep-dive-rubric.md`｜安全：`refs/safety-index.md`｜监测：`refs/field-watch.md`
 
 ## 项目 Skills
 
